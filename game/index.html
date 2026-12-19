@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INKBOUND 3D — The Midnight Escape</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐙</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud">
+  <div id="brand"><b>INKBOUND <span>3D</span></b><small id="gallery">Whale Shark Hall</small></div>
+  <div id="objective"><span id="objText">Steal the Moon Pearl</span><div id="eyeWrap"><div id="eyeLabel">👁 EYE</div><div id="eyeBar"><div id="eyeFill"></div></div></div></div>
+  <div id="timer">0:00</div>
+  <div id="inkHud"><span class="drop" id="drop1">●</span><span class="drop" id="drop2">●</span><small>SPACE<br>Ink Double</small></div>
+  <div id="prompt"></div>
+  <div id="status"></div>
+  <div id="controls">WASD swim · SHIFT sneak · E hide / grab · SPACE Ink Double · R restart · H help</div>
+</div>
+<div id="labels"></div>
+<div id="overlay"></div>
+<script src="src/engine.js"></script>
+<script src="src/world.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

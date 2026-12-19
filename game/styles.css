@@ -1,0 +1,24 @@
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#04141f;font-family:Verdana,Geneva,sans-serif;color:#eafcff}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+#hud{position:fixed;inset:0;pointer-events:none;text-shadow:0 2px 8px #000c}
+#brand{position:absolute;top:18px;left:22px;font-size:30px;letter-spacing:2px}
+#brand span{color:#35ff96}#brand small{display:block;font-size:14px;letter-spacing:3px;color:#9beaff;margin-top:3px;text-transform:uppercase}
+#objective{position:absolute;top:16px;left:50%;transform:translateX(-50%);text-align:center;font-size:22px;font-weight:bold;background:#02101acc;border:2px solid #00d9f588;border-radius:16px;padding:9px 22px 11px;min-width:340px}
+#eyeWrap{display:flex;align-items:center;gap:10px;margin-top:7px;font-size:13px}
+#eyeBar{flex:1;height:13px;background:#ffffff26;border-radius:8px;overflow:hidden;border:1px solid #fff8}
+#eyeFill{height:100%;width:0%;background:linear-gradient(90deg,#ffd45a,#ff7a1a,#ff3657);border-radius:8px;transition:width .08s linear}
+#timer{position:absolute;top:20px;right:24px;font-size:28px;font-weight:bold;background:#02101a99;padding:6px 14px;border-radius:12px}
+#inkHud{position:absolute;left:24px;bottom:24px;background:#160a2acc;border:2px solid #ad54ff99;border-radius:16px;padding:10px 14px;text-align:center}
+#inkHud .drop{font-size:34px;color:#c77dff;text-shadow:0 0 14px #ad54ff;margin:0 3px}
+#inkHud .drop.spent{color:#4a3566;text-shadow:none}
+#inkHud small{display:block;font-size:11px;letter-spacing:1px;line-height:1.35;color:#e4c6ff}
+#prompt{position:absolute;bottom:92px;left:50%;transform:translateX(-50%);font-size:20px;font-weight:bold;background:#02101ad9;border:2px solid #ffd45a;border-radius:999px;padding:8px 20px;display:none}
+#status{position:absolute;bottom:150px;left:50%;transform:translateX(-50%);font-size:19px;font-weight:bold;color:#ffe9a8}
+#controls{position:absolute;right:22px;bottom:22px;font-size:13px;background:#02101a99;padding:8px 12px;border-radius:10px;color:#c9f3ff}
+#labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.label{position:absolute;transform:translate(-50%,-100%);font-weight:bold;font-size:30px;text-shadow:0 2px 6px #000}
+.label.hiddenTag{font-size:15px;letter-spacing:2px;color:#35ff96;background:#02101acc;border:1px solid #35ff96;padding:3px 9px;border-radius:999px}
+#overlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:#020b12b8;pointer-events:none}
+#overlay .card{max-width:640px;background:#082535f2;border:3px solid #00d9f5;border-radius:24px;padding:30px 38px;text-align:center;box-shadow:0 24px 80px #000}
+#overlay h1{margin:0 0 10px;font-size:42px;letter-spacing:2px}#overlay h1 span{color:#35ff96}
+#overlay p{font-size:18px;line-height:1.55}#overlay .big{font-size:24px;color:#ffd45a;font-weight:bold}
