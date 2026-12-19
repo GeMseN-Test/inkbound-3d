@@ -14,7 +14,7 @@ ok('real WebGL context', engine.includes("getContext('webgl'"));
 ok('perspective camera', engine.includes('persp') && main.includes('M.persp'));
 ok('depth buffer on', engine.includes('DEPTH_TEST'));
 ok('volumetric cones clipped by cover', engine.includes('visionCone') && engine.includes('rayBox'));
-ok('no network references in game', !/https?:\/\//.test(engine+world+main+html));
+ok('no network references in game', !/https?:\/\//.test((engine+world+main+html).replace(/xmlns='http:\/\/www\.w3\.org\/2000\/svg'/g,'')));
 ok('no CDN / library import', !/three|cdn|import\s/.test(engine+main));
 ok('3 galleries named', ['Whale Shark Hall','Jellyfish Rotunda','Security Atrium'].every(s=>world.includes(s)));
 ok('5 guard patrols', (world.match(/pts:\[/g)||[]).length === 5);
